@@ -13,7 +13,9 @@ Line of file
 Example:
  
 > !.htaccess
+
 > <IfModule mod_rewrite.c>
+
 > RewriteEngine On
 > RewriteRule (.*)$ public/ [L]
 > </IfModule>
