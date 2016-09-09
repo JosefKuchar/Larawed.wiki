@@ -23,8 +23,13 @@ Example:
 > </IfModule>
 
 > !public/.htaccess
+
 > RewriteEngine On
+
 > RewriteCond %{REQUEST_FILENAME} !-f
+
 > RewriteRule ^(.*[^/])$ // [L,R=301]
+
 > RewriteCond %{REQUEST_FILENAME} !-f
+
 > RewriteRule ^ /index.php [L]
