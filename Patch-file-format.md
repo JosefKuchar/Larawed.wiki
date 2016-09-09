@@ -12,15 +12,15 @@ Line of file
 
 Example:
  
-`!.htaccess`
-`<IfModule mod_rewrite.c>`
-`RewriteEngine On`
-`RewriteRule (.*)$ public/ [L]`
-`</IfModule>`
+> !.htaccess
+> <IfModule mod_rewrite.c>
+> RewriteEngine On
+> RewriteRule (.*)$ public/ [L]
+> </IfModule>
 
-`!public/.htaccess`
-`RewriteEngine On`
-`RewriteCond %{REQUEST_FILENAME} !-f`
-`RewriteRule ^(.*[^/])$ // [L,R=301]`
-`RewriteCond %{REQUEST_FILENAME} !-f`
-`RewriteRule ^ /index.php [L]`
+> !public/.htaccess
+> RewriteEngine On
+> RewriteCond %{REQUEST_FILENAME} !-f
+> RewriteRule ^(.*[^/])$ // [L,R=301]
+> RewriteCond %{REQUEST_FILENAME} !-f
+> RewriteRule ^ /index.php [L]
