@@ -11,7 +11,8 @@ Line of file
 `RewriteEngine On`
 
 Example:
-`!.htaccess
+`
+!.htaccess
 <IfModule mod_rewrite.c>
 RewriteEngine On
 RewriteRule (.*)$ public/$1 [L]
@@ -22,4 +23,5 @@ RewriteEngine On
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteRule ^(.*[^/])$ /$1/ [L,R=301]
 RewriteCond %{REQUEST_FILENAME} !-f
-RewriteRule ^ /index.php [L]`
+RewriteRule ^ /index.php [L]
+`
